@@ -1,4 +1,22 @@
-## Hi there 👋
+### Привет! 👋 Я Іван
+💡 Python-разработчик, интересуюсь Backend.
+
+*## 🔧 Мои Hard Skills:*
+
+- *Python, ООП, алгоритмы*
+- *Telegram, pyrogram*
+- *PyGame*
+- *Flask, REST API*
+- *SQLite*
+
+*## 📌 Мои проекты:*
+
+- *Flask API для погоды*
+- *Telegram бот с мини-играми*
+- *Модель предсказания цен*
+
+*📫 Контакты: [Telegram](https://t.me/@Xo1gt)* 
+
 
 <!--
 **Ivan-Zybo/Ivan-Zybo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
